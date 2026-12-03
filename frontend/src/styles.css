@@ -311,3 +311,36 @@ h2 { font-size: clamp(2.3rem, 4.6vw, 3.9rem); }
 .proceso__video p { color: #6B6F72; line-height: 1.6; margin: 0; }
 .proceso__video video { width: 100%; aspect-ratio: 16 / 9; border-radius: 20px; background: #1B252C; box-shadow: 0 30px 60px rgba(27, 37, 44, .18); display: block; }
 @media (max-width: 900px) { .proceso__video { grid-template-columns: 1fr; gap: 24px; margin-top: 48px; } }
+
+/* Celulares */
+html, body { overflow-x: clip; }
+@media (max-width: 760px) {
+  .pestanas { overflow-x: auto; flex-wrap: nowrap; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  .pestanas::-webkit-scrollbar { display: none; }
+  .pestanas button { flex: 0 0 auto; white-space: nowrap; min-height: 44px; scroll-snap-align: start; }
+  .nav__menu { display: grid; place-items: center; width: 44px; height: 44px; margin-right: -10px; }
+  .modal { padding: 0; }
+  .modal__caja { max-height: 100dvh; height: 100dvh; width: 100%; overflow-y: auto; }
+}
+@media (max-width: 600px) {
+  .seccion { padding: 68px 0; }
+  .nav__fila { height: 68px; }
+  .nav__enlaces { top: 68px; max-height: calc(100dvh - 68px); overflow-y: auto; }
+  .hero h1 { font-size: clamp(2.4rem, 11vw, 3.2rem); }
+  .hero__sobre { font-size: .7rem; letter-spacing: .18em; }
+  .hero__acciones { flex-direction: column; align-items: stretch; }
+  .hero__acciones .boton { justify-content: center; }
+  .seccion h2 { font-size: clamp(1.9rem, 8.5vw, 2.4rem); }
+  .escena { height: 340px; overflow: hidden; }
+  .modulo3d { width: 210px; height: 210px; }
+  .escena__render { width: 38%; right: 14px; top: 14px; border-width: 4px; }
+  .escena__dato { left: 14px; bottom: 14px; font-size: .78rem; padding: 10px 14px; }
+  .socios { gap: 28px 16px; }
+  .testimonio__foto { width: 140px; margin: 0 auto; }
+  .proceso__video { margin-top: 40px; }
+  .proceso__video video { border-radius: 14px; }
+  .formulario { padding: 22px 18px; }
+  input, select, textarea { font-size: 16px !important; }
+  .pie a { display: inline-block; padding: 8px 0; }
+  .whatsapp { right: 16px; bottom: 16px; width: 52px; height: 52px; }
+}
