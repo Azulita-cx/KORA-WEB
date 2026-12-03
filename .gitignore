@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.venv/
+video/tts/.venv/
+video/out/*.png
+*.log
+.env
+.env.*
+.DS_Store
+.npm-cache/
+canva/
+logos-raw/
+video/muestras-voz/

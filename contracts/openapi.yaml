@@ -1,0 +1,265 @@
+openapi: 3.0.3
+info:
+  title: API web KORA
+  version: 1.1.0
+  description: |
+    Contrato entre el frontend (Claude, `frontend/`) y el backend (Codex, `backend/`) de la web de
+    KORA · Cubiertas térmicas modulares. JSON en español y camelCase. Fechas ISO 8601.
+    Es la fuente de verdad: si el código no coincide con este archivo, el error está en el código.
+servers:
+  - url: http://localhost:4000
+security: []
+
+paths:
+  /api/v1/salud:
+    get:
+      operationId: obtenerSalud
+      responses:
+        '200':
+          description: API en línea
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Salud' }
+
+  /api/v1/marca:
+    get:
+      operationId: obtenerMarca
+      summary: Datos de la marca (nombre, eslogan, cifras y contacto)
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Marca' }
+
+  /api/v1/proyectos:
+    get:
+      operationId: listarProyectos
+      summary: Proyectos del portafolio, del más reciente al más antiguo
+      parameters:
+        - name: categoria
+          in: query
+          schema: { $ref: '#/components/schemas/CategoriaProyecto' }
+        - name: destacado
+          in: query
+          schema: { type: boolean }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [datos, total]
+                properties:
+                  datos:
+                    type: array
+                    items: { $ref: '#/components/schemas/Proyecto' }
+                  total: { type: integer }
+        '400':
+          description: Parámetro inválido
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+
+  /api/v1/proyectos/{slug}:
+    get:
+      operationId: obtenerProyecto
+      parameters:
+        - name: slug
+          in: path
+          required: true
+          schema: { type: string }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Proyecto' }
+        '404':
+          description: No existe
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+
+  /api/v1/testimonios:
+    get:
+      operationId: listarTestimonios
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [datos]
+                properties:
+                  datos:
+                    type: array
+                    items: { $ref: '#/components/schemas/Testimonio' }
+
+  /api/v1/proceso:
+    get:
+      operationId: listarProceso
+      summary: Pasos del servicio, en orden, para transmitir transparencia
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [datos]
+                properties:
+                  datos:
+                    type: array
+                    items: { $ref: '#/components/schemas/PasoProceso' }
+
+  /api/v1/contactos:
+    post:
+      operationId: crearContacto
+      summary: Solicitud de contacto o cotización desde la web
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/ContactoEntrada' }
+      responses:
+        '201':
+          description: Recibido
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [id, mensaje, creadoEn]
+                properties:
+                  id: { type: string }
+                  mensaje: { type: string, example: 'Gracias, te contactaremos en menos de 24 horas.' }
+                  creadoEn: { type: string, format: date-time }
+        '422':
+          description: Datos inválidos
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+
+components:
+  schemas:
+    Salud:
+      type: object
+      required: [estado, version]
+      properties:
+        estado: { type: string, enum: [ok] }
+        version: { type: string }
+
+    CategoriaProyecto:
+      type: string
+      enum: [conceptual, academico, concurso, realizado]
+      description: |
+        conceptual = proyectos conceptuales en 3D; academico = proyectos académicos;
+        concurso = concursos; realizado = proyectos realizados
+
+    Marca:
+      type: object
+      required: [nombre, eslogan, descripcion, cifras, contacto]
+      properties:
+        nombre: { type: string, example: KORA }
+        eslogan: { type: string }
+        descripcion: { type: string }
+        cifras:
+          type: array
+          items:
+            type: object
+            required: [valor, etiqueta]
+            properties:
+              valor: { type: string, example: '120+' }
+              etiqueta: { type: string, example: 'terrazas techadas' }
+        contacto:
+          type: object
+          required: [correo, telefono, whatsapp, direccion, redes]
+          properties:
+            correo: { type: string }
+            telefono: { type: string }
+            whatsapp: { type: string, description: 'Solo dígitos con código de país, p. ej. 51987654321' }
+            direccion: { type: string }
+            redes:
+              type: array
+              items:
+                type: object
+                required: [red, url]
+                properties:
+                  red: { type: string, enum: [instagram, facebook, linkedin, tiktok] }
+                  url: { type: string }
+
+    Proyecto:
+      type: object
+      required: [slug, titulo, categoria, resumen, descripcion, ubicacion, anio, area, destacado, etiquetas, imagenes]
+      properties:
+        slug: { type: string }
+        titulo: { type: string }
+        categoria: { $ref: '#/components/schemas/CategoriaProyecto' }
+        resumen: { type: string, description: 'Una frase' }
+        descripcion: { type: string }
+        ubicacion: { type: string }
+        anio: { type: integer }
+        area: { type: string, example: '48 m²' }
+        destacado: { type: boolean }
+        reconocimiento: { type: string, nullable: true, description: 'Premio o mención (concursos)' }
+        etiquetas:
+          type: array
+          items: { type: string }
+        imagenes:
+          type: array
+          items:
+            type: object
+            required: [url, alt, tipo]
+            properties:
+              url: { type: string, description: 'URL absoluta o ruta servida por el backend' }
+              alt: { type: string }
+              tipo: { type: string, enum: [render, foto, plano] }
+
+    Testimonio:
+      type: object
+      required: [id, nombre, cargo, texto, calificacion]
+      properties:
+        id: { type: string }
+        nombre: { type: string }
+        cargo: { type: string, example: 'Presidenta de junta, Edificio Los Álamos' }
+        texto: { type: string }
+        calificacion: { type: integer, minimum: 1, maximum: 5 }
+        proyectoSlug: { type: string, nullable: true }
+        foto: { type: string, nullable: true, description: 'Ruta del retrato, p. ej. /testimonios/ana.jpg (servida por el frontend)' }
+
+    PasoProceso:
+      type: object
+      required: [orden, titulo, descripcion, duracion, entregable]
+      properties:
+        orden: { type: integer }
+        titulo: { type: string }
+        descripcion: { type: string }
+        duracion: { type: string, example: '2 a 3 días' }
+        entregable: { type: string }
+
+    ContactoEntrada:
+      type: object
+      required: [nombre, correo, mensaje]
+      properties:
+        nombre: { type: string, minLength: 2, maxLength: 80 }
+        correo: { type: string, format: email }
+        telefono: { type: string, maxLength: 20 }
+        tipoProyecto: { type: string, enum: [vivienda, edificio, comercial, otro] }
+        areaAproximada: { type: string, maxLength: 20 }
+        mensaje: { type: string, minLength: 10, maxLength: 1000 }
+
+    Error:
+      type: object
+      required: [codigo, mensaje]
+      properties:
+        codigo: { type: string }
+        mensaje: { type: string }
+        detalles:
+          type: array
+          items:
+            type: object
+            properties:
+              campo: { type: string }
+              mensaje: { type: string }

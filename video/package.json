@@ -1,0 +1,1 @@
+{"name":"kora-video","private":true,"type":"module","scripts":{"studio":"remotion studio","render":"remotion render KoraProceso out/kora-proceso.mp4"},"dependencies":{"remotion":"4.0.380","@remotion/cli":"4.0.380","react":"19.1.0","react-dom":"19.1.0"},"allowScripts":{"esbuild@0.25.0":true}}
