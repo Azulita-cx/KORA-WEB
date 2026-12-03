@@ -48,19 +48,19 @@ export function Icono({ nombre, tam = 24, grosor = 1.6, className = '' }) {
 }
 
 export const SOCIOS = [
-  { nombre: 'Milton Capcha Placencia', rol: 'Socio · Dirección de proyectos', foto: '/socios/milton.jpg', valor: 'Organización' },
-  { nombre: 'Abraham Arotinco Limaco', rol: 'Socio · Relación con clientes', foto: '/socios/abraham.jpg', valor: 'Comunicación' },
-  { nombre: 'Rodolfo Azula Medina', rol: 'Socio · Diseño e innovación', foto: '/socios/rodolfo.jpg', valor: 'Creatividad' },
-  { nombre: 'Rubi Vilca Vásquez', rol: 'Socia · Ingeniería y producción', foto: '/socios/rubi.jpg', valor: 'Cooperación' },
-  { nombre: 'Jamely Eslava Sarmiento', rol: 'Socia · Planificación y calidad', foto: '/socios/jamely.jpg', valor: 'Respeto' },
+  { nombre: 'Milton Capcha Placencia', rol: 'Socio · Dirección de proyectos', foto: 'socios/milton.jpg', valor: 'Organización' },
+  { nombre: 'Abraham Arotinco Limaco', rol: 'Socio · Relación con clientes', foto: 'socios/abraham.jpg', valor: 'Comunicación' },
+  { nombre: 'Rodolfo Azula Medina', rol: 'Socio · Diseño e innovación', foto: 'socios/rodolfo.jpg', valor: 'Creatividad' },
+  { nombre: 'Rubi Vilca Vásquez', rol: 'Socia · Ingeniería y producción', foto: 'socios/rubi.jpg', valor: 'Cooperación' },
+  { nombre: 'Jamely Eslava Sarmiento', rol: 'Socia · Planificación y calidad', foto: 'socios/jamely.jpg', valor: 'Respeto' },
 ]
 
 // Clientes (logos oficiales; uso solo para la exposición, la web no se publica)
 export const CLIENTES = [
-  { nombre: 'Los Portales', logo: '/clientes/losportales.svg' },
-  { nombre: 'Besco', logo: '/clientes/besco.svg' },
-  { nombre: 'Imagina', logo: '/clientes/imagina.svg' },
-  { nombre: 'Menorca', logo: '/clientes/menorca.svg' },
-  { nombre: 'Edifica', logo: '/clientes/edifica.svg' },
-  { nombre: 'Marcan', logo: '/clientes/marcan.svg' },
+  { nombre: 'Los Portales', logo: 'clientes/losportales.svg' },
+  { nombre: 'Besco', logo: 'clientes/besco.svg' },
+  { nombre: 'Imagina', logo: 'clientes/imagina.svg' },
+  { nombre: 'Menorca', logo: 'clientes/menorca.svg' },
+  { nombre: 'Edifica', logo: 'clientes/edifica.svg' },
+  { nombre: 'Marcan', logo: 'clientes/marcan.svg' },
 ]

@@ -67,7 +67,7 @@ h2 { font-size: clamp(2.3rem, 4.6vw, 3.9rem); }
 
 /* Hero */
 .hero { position: relative; min-height: 100svh; display: flex; align-items: flex-end; padding: 140px 0 110px; overflow: hidden; color: var(--crema); }
-.hero__fondo { position: absolute; inset: -6% 0 0; background: url('/hero.jpg') center 40%/cover; transform: scale(1.08); will-change: transform; z-index: -2; animation: zoom 2.4s var(--suave); }
+.hero__fondo { position: absolute; inset: -6% 0 0; background: url('../public/hero.jpg') center 40%/cover; transform: scale(1.08); will-change: transform; z-index: -2; animation: zoom 2.4s var(--suave); }
 @keyframes zoom { from { transform: scale(1.2); } }
 .hero__velo { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(18,26,31,.88) 0%, rgba(18,26,31,.55) 45%, rgba(18,26,31,.05) 80%), linear-gradient(0deg, rgba(18,26,31,.6), transparent 40%); }
 .hero__sobre { font-size: .8rem; letter-spacing: .24em; text-transform: uppercase; color: var(--arena); max-width: 440px; }

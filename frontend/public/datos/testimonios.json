@@ -1,0 +1,56 @@
+[
+  {
+    "id": "t1",
+    "nombre": "Rosa Linares",
+    "cargo": "Presidenta de junta, Los Sauces",
+    "texto": "Pudimos usar los tendales durante el montaje y recibimos el plano para el mantenimiento.",
+    "calificacion": 5,
+    "proyectoSlug": "terraza-los-sauces",
+    "foto": "/testimonios/t1.jpg"
+  },
+  {
+    "id": "t2",
+    "nombre": "Luis Salas",
+    "cargo": "Padre de familia, Las Retamas",
+    "texto": "Mis hijos riegan las macetas mientras ponemos la mesa. Ahora podemos almorzar juntos en la azotea.",
+    "calificacion": 4,
+    "proyectoSlug": "patio-las-retamas",
+    "foto": "/testimonios/t2.jpg"
+  },
+  {
+    "id": "t3",
+    "nombre": "Ana Valdivia",
+    "cargo": "Dueña del restaurante El Andén",
+    "texto": "Montaron la cubierta el día que cerramos. Al día siguiente volvimos a servir el almuerzo en la terraza.",
+    "calificacion": 5,
+    "proyectoSlug": "comedor-del-anden",
+    "foto": "/testimonios/t3.jpg"
+  },
+  {
+    "id": "t4",
+    "nombre": "Julio Neira",
+    "cargo": "Jubilado, Cayma",
+    "texto": "En la visita marcamos dónde caía el sol por la tarde y pude elegir el sitio para mi banca.",
+    "calificacion": 5,
+    "proyectoSlug": null,
+    "foto": "/testimonios/t4.jpg"
+  },
+  {
+    "id": "t5",
+    "nombre": "Elena Ponce",
+    "cargo": "Administradora del condominio Los Sauces",
+    "texto": "El cronograma por sectores nos permitió avisar a cada piso cuándo quedaba libre su tendal.",
+    "calificacion": 5,
+    "proyectoSlug": "terraza-los-sauces",
+    "foto": "/testimonios/t5.jpg"
+  },
+  {
+    "id": "t6",
+    "nombre": "Pablo Cornejo",
+    "cargo": "Arquitecto docente y jurado de Ideas para el Barrio",
+    "texto": "El proyecto explicó con claridad cómo montar cada tramo sin paralizar el mercado.",
+    "calificacion": 5,
+    "proyectoSlug": "mercado-bajo-sombra",
+    "foto": "/testimonios/t6.jpg"
+  }
+]

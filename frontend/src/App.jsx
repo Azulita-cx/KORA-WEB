@@ -9,7 +9,7 @@ const CATEGORIAS = [
   { id: 'academico', nombre: 'Académicos' },
 ]
 const nombreCategoria = (id) => CATEGORIAS.find((c) => c.id === id)?.nombre ?? id
-const respaldo = (e) => { e.currentTarget.onerror = null; e.currentTarget.src = '/hero.jpg' }
+const respaldo = (e) => { e.currentTarget.onerror = null; e.currentTarget.src = 'hero.jpg' }
 
 // Aparece al entrar en pantalla
 function useRevelar() {
@@ -165,7 +165,7 @@ function Sistema() {
             <span className="rayo rayo--1" /><span className="rayo rayo--2" /><span className="rayo rayo--3" />
           </div>
           <div className="escena__dato"><Icono nombre="termometro" tam={20} /> Menos calor bajo la cubierta</div>
-          <img className="escena__render" src="/modulo-capas.jpg" alt="" loading="lazy" />
+          <img className="escena__render" src="modulo-capas.jpg" alt="" loading="lazy" />
         </div>
       </div>
     </section>
@@ -274,7 +274,7 @@ function Proceso() {
           {pasos.map((p, i) => (
             <li key={p.orden} className="paso revelar" style={{ '--d': `${i * 0.1}s` }}>
               <div className="paso__ilus">
-                <img src={`/iso/iso-0${Math.min(i + 1, 4)}.png`} alt="" onError={(e) => { e.currentTarget.style.display = 'none' }} />
+                <img src={`iso/iso-0${Math.min(i + 1, 4)}.png`} alt="" onError={(e) => { e.currentTarget.style.display = 'none' }} />
                 <span className="paso__icono"><Icono nombre={ICONOS_PASO[i] ?? 'check'} tam={26} /></span>
               </div>
               <span className="paso__num">{String(p.orden).padStart(2, '0')}</span>
@@ -293,7 +293,7 @@ function Proceso() {
             <h3>Mira el proceso completo</h3>
             <p>Del estudio previo a la garantía: cómo convertimos una azotea calurosa en una terraza que se usa todo el año.</p>
           </div>
-          <video src="/video/kora-proceso.mp4" poster="/video/kora-proceso.jpg" controls preload="metadata" playsInline />
+          <video src="video/kora-proceso.mp4" poster="video/kora-proceso.jpg" controls preload="metadata" playsInline />
         </div>
       </div>
     </section>
@@ -373,7 +373,7 @@ function Mision() {
   return (
     <section className="seccion seccion--piedra mision">
       <div className="contenedor mision__grilla">
-        <div className="mision__img revelar"><img src="/render/terraza-03.jpg" alt="Terraza con cubierta modular KORA" loading="lazy" /></div>
+        <div className="mision__img revelar"><img src="render/terraza-03.jpg" alt="Terraza con cubierta modular KORA" loading="lazy" /></div>
         <div className="mision__texto">
           <div className="revelar">
             <span className="sobretitulo">Misión</span>

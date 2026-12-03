@@ -1,0 +1,281 @@
+[
+  {
+    "slug": "patio-del-molle",
+    "titulo": "Terraza del Molle",
+    "categoria": "conceptual",
+    "resumen": "Una cubierta rodea la copa de un molle.",
+    "descripcion": "Los módulos dejan un vano para el árbol y dan sombra a la mesa familiar.",
+    "ubicacion": "Santiago de Surco, Lima",
+    "anio": 2026,
+    "area": "38 m²",
+    "destacado": true,
+    "etiquetas": [
+      "Cubierta modular",
+      "Terraza",
+      "Lima"
+    ],
+    "imagenes": [
+      {
+        "url": "/proyectos/patio-del-molle.jpg",
+        "alt": "Render de cubierta modular para Terraza del Molle",
+        "tipo": "render"
+      }
+    ]
+  },
+  {
+    "slug": "galeria-de-la-campina",
+    "titulo": "Terraza de la Campiña",
+    "categoria": "conceptual",
+    "resumen": "Una pérgola abre la terraza hacia la campiña.",
+    "descripcion": "La propuesta alterna paños opacos y franjas abiertas para que corra la brisa entre las bancas.",
+    "ubicacion": "Moche, Trujillo",
+    "anio": 2025,
+    "area": "45 m²",
+    "destacado": false,
+    "etiquetas": [
+      "Cubierta modular",
+      "Terraza",
+      "Trujillo"
+    ],
+    "imagenes": [
+      {
+        "url": "/proyectos/galeria-de-la-campina.jpg",
+        "alt": "Render de cubierta modular para Terraza de la Campiña",
+        "tipo": "render"
+      }
+    ]
+  },
+  {
+    "slug": "azotea-escalonada",
+    "titulo": "Azotea escalonada",
+    "categoria": "conceptual",
+    "resumen": "Dos alturas de cubierta acompañan los niveles de la azotea.",
+    "descripcion": "La sección más alta enmarca la vista al Misti desde el descanso de la escalera.",
+    "ubicacion": "Cayma, Arequipa",
+    "anio": 2024,
+    "area": "52 m²",
+    "destacado": false,
+    "etiquetas": [
+      "Cubierta modular",
+      "Azotea",
+      "Arequipa"
+    ],
+    "imagenes": [
+      {
+        "url": "/proyectos/azotea-escalonada.jpg",
+        "alt": "Render de cubierta modular para Azotea escalonada",
+        "tipo": "render"
+      }
+    ]
+  },
+  {
+    "slug": "aula-entre-patios",
+    "titulo": "Azotea de lectura",
+    "categoria": "academico",
+    "resumen": "Una azotea de biblioteca gana mesas de lectura al aire libre.",
+    "descripcion": "El estudio compara pendientes para recoger la lluvia sin mojar el recorrido entre mesas.",
+    "ubicacion": "Wanchaq, Cusco",
+    "anio": 2026,
+    "area": "59 m²",
+    "destacado": true,
+    "etiquetas": [
+      "Cubierta modular",
+      "Azotea",
+      "Cusco"
+    ],
+    "imagenes": [
+      {
+        "url": "/proyectos/aula-entre-patios.jpg",
+        "alt": "Render de cubierta modular para Azotea de lectura",
+        "tipo": "render"
+      }
+    ]
+  },
+  {
+    "slug": "taller-del-viento",
+    "titulo": "Terraza del viento",
+    "categoria": "academico",
+    "resumen": "Una terraza de estudio aprovecha la ventilación cruzada.",
+    "descripcion": "Las maquetas exploran la separación entre paños para sombrear las bancas en las tardes de verano.",
+    "ubicacion": "Castilla, Piura",
+    "anio": 2025,
+    "area": "66 m²",
+    "destacado": false,
+    "etiquetas": [
+      "Cubierta modular",
+      "Terraza",
+      "Piura"
+    ],
+    "imagenes": [
+      {
+        "url": "/proyectos/taller-del-viento.jpg",
+        "alt": "Render de cubierta modular para Terraza del viento",
+        "tipo": "render"
+      }
+    ]
+  },
+  {
+    "slug": "umbral-de-sillar",
+    "titulo": "Terraza entre parras",
+    "categoria": "academico",
+    "resumen": "La sombra de un parral se prolonga sobre una terraza.",
+    "descripcion": "El ejercicio combina una franja de cubierta térmica con una estructura abierta para guiar las parras.",
+    "ubicacion": "Pueblo Nuevo, Ica",
+    "anio": 2024,
+    "area": "73 m²",
+    "destacado": false,
+    "etiquetas": [
+      "Cubierta modular",
+      "Terraza",
+      "Ica"
+    ],
+    "imagenes": [
+      {
+        "url": "/proyectos/umbral-de-sillar.jpg",
+        "alt": "Render de cubierta modular para Terraza entre parras",
+        "tipo": "render"
+      }
+    ]
+  },
+  {
+    "slug": "mercado-bajo-sombra",
+    "titulo": "Azotea del mercado",
+    "categoria": "concurso",
+    "resumen": "La azotea de un mercado incorpora mesas para el descanso de comerciantes.",
+    "descripcion": "La propuesta organiza el montaje por tramos para mantener libre el acceso de proveedores.",
+    "ubicacion": "Paucarpata, Arequipa",
+    "anio": 2026,
+    "area": "80 m²",
+    "destacado": true,
+    "reconocimiento": "Primer puesto, Ideas para el Barrio",
+    "etiquetas": [
+      "Cubierta modular",
+      "Azotea",
+      "Arequipa"
+    ],
+    "imagenes": [
+      {
+        "url": "/proyectos/mercado-bajo-sombra.jpg",
+        "alt": "Render de cubierta modular para Azotea del mercado",
+        "tipo": "render"
+      }
+    ]
+  },
+  {
+    "slug": "patio-de-lectura",
+    "titulo": "Terraza de lectura",
+    "categoria": "concurso",
+    "resumen": "Una terraza vecinal recibe un rincón de lectura bajo cubierta.",
+    "descripcion": "Las mesas se agrupan junto a las jardineras para que el paso entre la escalera y el huerto quede libre.",
+    "ubicacion": "Pueblo Libre, Lima",
+    "anio": 2025,
+    "area": "87 m²",
+    "destacado": false,
+    "reconocimiento": "Mención en Espacios de Lectura",
+    "etiquetas": [
+      "Cubierta modular",
+      "Terraza",
+      "Lima"
+    ],
+    "imagenes": [
+      {
+        "url": "/proyectos/patio-de-lectura.jpg",
+        "alt": "Render de cubierta modular para Terraza de lectura",
+        "tipo": "render"
+      }
+    ]
+  },
+  {
+    "slug": "mirador-del-valle",
+    "titulo": "Azotea mirador del valle",
+    "categoria": "concurso",
+    "resumen": "Una cubierta enmarca el paisaje desde una azotea comunal.",
+    "descripcion": "Los apoyos se concentran detrás de las bancas para despejar la vista hacia el valle.",
+    "ubicacion": "San Jerónimo, Cusco",
+    "anio": 2024,
+    "area": "94 m²",
+    "destacado": false,
+    "reconocimiento": "Finalista, Paisaje del Valle",
+    "etiquetas": [
+      "Cubierta modular",
+      "Azotea",
+      "Cusco"
+    ],
+    "imagenes": [
+      {
+        "url": "/proyectos/mirador-del-valle.jpg",
+        "alt": "Render de cubierta modular para Azotea mirador del valle",
+        "tipo": "render"
+      }
+    ]
+  },
+  {
+    "slug": "terraza-los-sauces",
+    "titulo": "Terraza Los Sauces",
+    "categoria": "realizado",
+    "resumen": "La junta recuperó su terraza común para reuniones al aire libre.",
+    "descripcion": "Instalamos la cubierta por sectores para que los vecinos siguieran usando los tendales durante la obra.",
+    "ubicacion": "Santiago de Surco, Lima",
+    "anio": 2026,
+    "area": "101 m²",
+    "destacado": true,
+    "etiquetas": [
+      "Cubierta modular",
+      "Terraza",
+      "Lima"
+    ],
+    "imagenes": [
+      {
+        "url": "/proyectos/terraza-los-sauces.jpg",
+        "alt": "Foto de la cubierta modular de Terraza Los Sauces",
+        "tipo": "foto"
+      }
+    ]
+  },
+  {
+    "slug": "comedor-del-anden",
+    "titulo": "Terraza del Andén",
+    "categoria": "realizado",
+    "resumen": "Un restaurante amplió la sombra sobre sus mesas exteriores.",
+    "descripcion": "Distribuimos los módulos a lo largo de la terraza y mantuvimos libre el paso del personal entre las mesas.",
+    "ubicacion": "Víctor Larco Herrera, Trujillo",
+    "anio": 2025,
+    "area": "108 m²",
+    "destacado": false,
+    "etiquetas": [
+      "Cubierta modular",
+      "Terraza",
+      "Trujillo"
+    ],
+    "imagenes": [
+      {
+        "url": "/proyectos/comedor-del-anden.jpg",
+        "alt": "Foto de la cubierta modular de Terraza del Andén",
+        "tipo": "foto"
+      }
+    ]
+  },
+  {
+    "slug": "patio-las-retamas",
+    "titulo": "Azotea Las Retamas",
+    "categoria": "realizado",
+    "resumen": "Una familia ganó sombra para almorzar en la azotea.",
+    "descripcion": "El techo cubre la mesa familiar y deja una franja soleada para las macetas de hierbas.",
+    "ubicacion": "La Tinguiña, Ica",
+    "anio": 2024,
+    "area": "115 m²",
+    "destacado": false,
+    "etiquetas": [
+      "Cubierta modular",
+      "Azotea",
+      "Ica"
+    ],
+    "imagenes": [
+      {
+        "url": "/proyectos/patio-las-retamas.jpg",
+        "alt": "Foto de la cubierta modular de Azotea Las Retamas",
+        "tipo": "foto"
+      }
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "orden": 1,
+    "titulo": "Estudio previo",
+    "descripcion": "Visitamos la terraza o azotea y medimos niveles, accesos y exposición al sol.",
+    "duracion": "1 a 2 días",
+    "entregable": "Ficha de diagnóstico y plano de medidas"
+  },
+  {
+    "orden": 2,
+    "titulo": "Diseño personalizado",
+    "descripcion": "Revisamos contigo el modelo 3D, el presupuesto cerrado y la cláusula para aprobar cambios.",
+    "duracion": "3 a 5 días",
+    "entregable": "Modelo 3D, presupuesto y contrato"
+  },
+  {
+    "orden": 3,
+    "titulo": "Fabricación",
+    "descripcion": "Preparamos los módulos en taller y verificamos sus medidas antes del despacho.",
+    "duracion": "2 a 3 semanas",
+    "entregable": "Módulos revisados y listos para montaje"
+  },
+  {
+    "orden": 4,
+    "titulo": "Instalación",
+    "descripcion": "Montamos los módulos y revisamos contigo las uniones y el drenaje.",
+    "duracion": "2 a 5 días",
+    "entregable": "Cubierta instalada y acta de entrega"
+  },
+  {
+    "orden": 5,
+    "titulo": "Garantía y mantenimiento",
+    "descripcion": "Entregamos la garantía y coordinamos la revisión de fijaciones y canaletas.",
+    "duracion": "Según el calendario acordado",
+    "entregable": "Certificado de garantía y plan de mantenimiento"
+  }
+]

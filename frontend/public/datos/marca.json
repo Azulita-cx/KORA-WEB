@@ -1,0 +1,30 @@
+{
+  "nombre": "KORA",
+  "eslogan": "Soluciones modulares para espacios más habitables",
+  "descripcion": "Desde nuestra oficina en Santiago de Surco, Lima, diseñamos, fabricamos e instalamos cubiertas térmicas modulares para terrazas y azoteas en todo el Perú.",
+  "cifras": [
+    {
+      "valor": "8",
+      "etiqueta": "años de experiencia"
+    },
+    {
+      "valor": "64",
+      "etiqueta": "cubiertas instaladas"
+    },
+    {
+      "valor": "6",
+      "etiqueta": "ciudades con proyectos"
+    },
+    {
+      "valor": "18",
+      "etiqueta": "juntas asesoradas"
+    }
+  ],
+  "contacto": {
+    "correo": "hola@kora.example",
+    "telefono": "+51 1 555 0184",
+    "whatsapp": "51954016284",
+    "direccion": "Calle Los Fresnos 214, oficina 302, Santiago de Surco, Lima",
+    "redes": []
+  }
+}
